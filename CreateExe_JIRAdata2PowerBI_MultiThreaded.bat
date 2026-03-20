@@ -1,0 +1,1 @@
+pyinstaller --onefile D:\git\PowerBI_Interface\JIRAdata2PowerBI_MultiThreaded.py
